@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-12-17",
+  "mods": [
+    {
+      "id": "group-lan-together",
+      "name": "局域网一起听（lan-together）",
+      "author": "空白",
+      "version": "1.6.0",
+      "description": "来自上游 QQ 交流群、作者「空白」自制的 Folia 模组。\n局域网一起听（lan-together）是 Folia 的局域网同步播放模组。同一 Wi-Fi 下，一台手机当主机，其他手机同步同一首歌、播放列表和播放进度；支持自动对齐、手动同步起播、随时接管主机。无需账号和公网，安装后从首页「一起听」创建或加入房间即可。当前版本 1.6.0。",
+      "category": "播放与队列",
+      "tags": [
+        "联网"
+      ],
+      "signed": false,
+      "sizeKb": 32.8,
+      "zip": "lan-together-1.6.0.zip",
+      "updatedAt": "2026-12-17"
+    }
+  ]
+}
