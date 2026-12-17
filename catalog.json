@@ -2,18 +2,449 @@
   "updatedAt": "2026-12-17",
   "mods": [
     {
-      "id": "group-lan-together",
-      "name": "局域网一起听（lan-together）",
+      "id": "cloud-cache",
+      "name": "云缓存供应商 Cloud Cache Provider",
+      "author": "furry-maimai-fork",
+      "version": "0.1.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\n把 Folia 的 AI 主题请求接到本地：先查 api.folia-ce.cn 的共享云缓存，命中直接返回；没命中再转发到你自己的 OpenAI 兼容上游，并把生成结果回传云端。",
+      "category": "工具与增强",
+      "tags": [
+        "工具"
+      ],
+      "signed": false,
+      "sizeKb": 87.3,
+      "zip": "cloud-cache-0.1.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "folium-netease",
+      "name": "网易云音乐",
+      "author": "irtrdr",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「irtrdr」自制的 Folia 模组。\n网易云音乐音源：扫码登录、搜索、播放、逐字歌词、曲库、云盘、听歌排行、每日推荐与私人 FM（带模式与场景）、探索页、歌单改动与听歌上报。桌面端经 main 入口工作线程里内嵌的 NeteaseCloudMusicApi Enhanced 请求，网页版发到部署者配置的 API 地址。在不带网易云的 Folia 上接管 netease 音源，沿用原来的登录。非官方第三方模组，取自 Folia 57964ac29，与 Folia 官方无关。",
+      "category": "音源",
+      "tags": [
+        "音乐源",
+        "联网"
+      ],
+      "signed": false,
+      "sizeKb": 21729.9,
+      "zip": "folium-netease-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "huanjing",
+      "name": "换景 Scene Shift",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nCloudy 律动「换景」的复古纸感组：横线纸、线场与剪报拼贴按歌词段落换景，一句词切成几镜，字词唱到时落进纸面。14 个参数可调（布景、转场、动势、流速、倒数、字号、纸背压痕、批注、页码、纸面小物、肌理、侧光、朱砂色、透明背景），五语言界面，跟随 Folia 的歌词时钟、字体、主题强调色与显示设置。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 933.8,
+      "zip": "huanjing-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "huayu",
+      "name": "话语 Huayu",
+      "author": "furry-maimai-fork",
+      "version": "1.3.18",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nZilux2 的「话语」歌词效果：整首歌是一段聊天记录，气泡逐句发进画面，逐字跟唱、头像、引用、撤回、拆句、会话栏与输入条全部来自上游真实舞台；30 种消息形状、4 种气泡质感、3 种入场/2 种出场、镜头跟随与推近、全部滑杆与头像图片均可调，五语言界面；新增 Folia 透明背景开关，关掉封面底与舞台底色，透出 Folia 自己的背景。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 310.3,
+      "zip": "huayu-1.3.18.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lan-together",
+      "name": "局域网一起听",
       "author": "空白",
       "version": "1.6.0",
       "description": "来自上游 QQ 交流群、作者「空白」自制的 Folia 模组。\n局域网一起听（lan-together）是 Folia 的局域网同步播放模组。同一 Wi-Fi 下，一台手机当主机，其他手机同步同一首歌、播放列表和播放进度；支持自动对齐、手动同步起播、随时接管主机。无需账号和公网，安装后从首页「一起听」创建或加入房间即可。当前版本 1.6.0。",
-      "category": "播放与队列",
+      "category": "联网与协作",
       "tags": [
-        "联网"
+        "联网",
+        "协作"
       ],
       "signed": false,
       "sizeKb": 32.8,
       "zip": "lan-together-1.6.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "letterpress",
+      "name": "活字印刷",
+      "author": "furry-maimai-fork",
+      "version": "1.1.8",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\n从 Aria 的「活字」提取的 Folium 歌词样式：金属铅字字盘、字模飞印、A/B 双纸页、逐字上墨、巨物压印与 30 种版式。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 117.8,
+      "zip": "letterpress-1.1.8.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-002-starfield",
+      "name": "LIZI 002 星际歌词",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「星际歌词」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 123.7,
+      "zip": "lizi-002-starfield-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-010-embers",
+      "name": "LIZI 010 余烬",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「余烬」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 149.1,
+      "zip": "lizi-010-embers-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-031-cube",
+      "name": "LIZI 031 CSS 立方体",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「CSS 立方体」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 55.8,
+      "zip": "lizi-031-cube-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-067-etch",
+      "name": "LIZI 067 电蚀刻痕",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「电蚀刻痕」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 87.2,
+      "zip": "lizi-067-etch-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-083-frost",
+      "name": "LIZI 083 霜花结晶",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「霜花结晶」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 114.0,
+      "zip": "lizi-083-frost-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-099-bioluma",
+      "name": "LIZI 099 生物荧光",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「生物荧光」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 94.4,
+      "zip": "lizi-099-bioluma-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-510-blockwall",
+      "name": "LIZI 510 积木字墙",
+      "author": "furry-maimai-fork",
+      "version": "1.0.1",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「积木字墙」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 158.4,
+      "zip": "lizi-510-blockwall-1.0.1.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-552-rainpavilion",
+      "name": "LIZI 552 烟雨江南",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「烟雨江南」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 359.5,
+      "zip": "lizi-552-rainpavilion-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-559-highway",
+      "name": "LIZI 559 落日公路",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「落日公路」的 Folium 搬运版，保留形态自己的场景背景。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 327.4,
+      "zip": "lizi-559-highway-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-563-arcade",
+      "name": "LIZI 563 体素街机",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「体素街机」的 Folium 搬运版，保留形态自己的场景背景。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 445.3,
+      "zip": "lizi-563-arcade-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-604-noir",
+      "name": "LIZI 604 黑色电影",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「黑色电影」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 349.8,
+      "zip": "lizi-604-noir-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-617-underwater",
+      "name": "LIZI 617 水底教室",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「水底教室」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 288.1,
+      "zip": "lizi-617-underwater-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-621-overpass",
+      "name": "LIZI 621 末日高架",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「末日高架」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 324.8,
+      "zip": "lizi-621-overpass-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-628-paperflash",
+      "name": "LIZI 628 纸页快闪",
+      "author": "furry-maimai-fork",
+      "version": "1.2.1",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 628「纸页快闪」的 Folium 搬运版（优化版）：保留正文报纸排版，中心词只比正文大一点；背景正文每 0.2 秒换一部分，帧率从约 1fps 提升到约 38fps。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 194.7,
+      "zip": "lizi-628-paperflash-1.2.1.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-629-motionpath",
+      "name": "LIZI 629 运动路径",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「运动路径」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 290.6,
+      "zip": "lizi-629-motionpath-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "lizi-631-startrack",
+      "name": "LIZI 631 星轨跟拍",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nLIZI 形态「星轨跟拍」的 Folium 搬运版，去掉黑底叠在宿主背景上。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 358.1,
+      "zip": "lizi-631-startrack-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "pixel-journey",
+      "name": "像素旅途 Pixel Journey",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nZilux2 的「像素旅途」歌词效果：围巾小狐陪你踩过歌词，在落日海港、萤火森林、云上风车、霓虹雨巷、深海遗迹、星河彼岸六处像素风景间穿行；踩字冒险、像素爆破、世界漫游三种演出方式，以及立体镜头、逐字星雨/花瓣/浪花、散字粒子、复古扫描线与背景压暗。完整搬入上游真实渲染与全部 15 个参数（沿途风景与演出方式用 0..63 / 0..7 位掩码，0 为自动），新增透明背景开关（只保留像素歌词字与译文，透出 Folia 自己的背景），跟随 Folia 歌词时钟、字体、暂停/静态预览与五种语言界面（zh-CN / zh-TW / en / in / vi）。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 350.8,
+      "zip": "pixel-journey-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "signal-channel",
+      "name": "失真频道 Signal",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nZilux2 的「失真频道」3D 歌词效果：Three.js 电视塔舞台、GLTF 模型与光学/Bloom 后处理、歌词分屏与故障切换、灯光样式、自动环绕镜头与换句撞击全部搬入；41 个上游参数全部可调，五语言界面；新增 Folia 专用透明背景开关：只留歌词电视与「01 ON AIR」牌，露出 Folia 自己的背景。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 16256.8,
+      "zip": "signal-channel-1.0.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "smtc-bridge",
+      "name": "系统媒体桥 SMTC Bridge",
+      "author": "furry-maimai-fork",
+      "version": "0.5.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\n读取系统当前播放，把曲目、封面、进度和歌词推给 Folia 的 Stage API，让 Folia 跟随别的播放器显示歌词而不自己发声。Windows 用 SMTC，Linux 用 MPRIS，macOS 支持 Spotify / Music（AppleScript）；歌词源加入汽水音乐。播放器面板提供本曲延迟调整和手动搜索歌词。系统音频频谱已预留开关与增益，等待 Folia 上游开放模组写入接口。",
+      "category": "工具与增强",
+      "tags": [
+        "工具"
+      ],
+      "signed": false,
+      "sizeKb": 519.6,
+      "zip": "smtc-bridge-0.5.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "sonic-bg",
+      "name": "音域回响 Sonic Resonance",
+      "author": "furry-maimai-fork",
+      "version": "2.3.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\n音域回响三维背景（默认从上方斜俯视）（自 Folia 社区版 sonic 像素级移植，上游 Mineradio sonic-topography，音频响应对齐 Wallpaper Engine 版 Sonic Topography v15）：发光柱地形由 8 个累积频段驱动，优先从原始频谱实时拆分，低频涟漪按节拍成簇扩散，漂浮方块随脉冲呼吸，配色跟随主题；轨道相机拖动转视角、双指缩放、双击回正，自动旋转水平角（默认关，可选顺/逆时针与 1–60°/秒，暂停时停下），陀螺仪视差（默认关）。调参：密度/幅度/范围/垂直/景深/发光/平滑/锐利，以及默认镜头俯角/水平角。three 随包 vendor。纯渲染端，无权限。",
+      "category": "动态背景",
+      "tags": [
+        "背景",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 344.9,
+      "zip": "sonic-bg-2.3.0.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "wenflash",
+      "name": "文闪",
+      "author": "furry-maimai-fork",
+      "version": "2.0.1",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\n与 Zilux2 同一套渲染引擎的「文闪」：整句链式排版、镜头跟唱、入场闪烁与纯色块/镂空、湿墨与印刷滤镜；Zilux2 文闪设置面板的参数全部搬入。背景默认半透明（露出宿主背景，保留黑边与镜头），可切完全透明；黑边可单独开关。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 712.7,
+      "zip": "wenflash-2.0.1.zip",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "zhaixing",
+      "name": "摘星 Stargazing",
+      "author": "furry-maimai-fork",
+      "version": "1.0.0",
+      "description": "来自上游 QQ 交流群、作者「furry-maimai-fork」自制的 Folia 模组。\nZilux2 的「摘星」银河歌词效果：银心星尘沿旋臂聚成歌词，可调银河配色、倾角、转速、亮度、飞行与成字时长、歌词大小、重点词与下一句；跟随 Folia 字体和封面色，新增透明背景开关，露出 Folia 自己的背景。界面支持五种语言。",
+      "category": "歌词样式",
+      "tags": [
+        "歌词",
+        "视觉效果"
+      ],
+      "signed": false,
+      "sizeKb": 647.6,
+      "zip": "zhaixing-1.0.0.zip",
       "updatedAt": "2026-12-17"
     }
   ]
